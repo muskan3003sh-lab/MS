@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Boyfriend's Day 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fcefee, #fddde6, #fae3f1);
+      color: #444;
+      text-align: center;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3.5rem;
+      margin-top: 50px;
+      color: #c94f7c;
+      animation: fadeIn 2s ease-in;
+    }
+    .message {
+      background: rgba(255, 255, 255, 0.8);
+      margin: 30px auto;
+      padding: 30px;
+      border-radius: 18px;
+      max-width: 700px;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      animation: fadeInUp 2s ease;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin: 50px auto;
+      max-width: 900px;
+      animation: fadeIn 2.5s ease-in;
+    }
+    .photo-card {
+      background: #fff;
+      padding: 10px;
+      border-radius: 15px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transform: rotate(-2deg);
+      transition: transform 0.3s ease;
+    }
+    .photo-card:nth-child(2) {
+      transform: rotate(2deg);
+    }
+    .photo-card img {
+      /* The images are portrait, so this size works well */
+      width: 260px;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .photo-card:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      margin: 40px;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      color: #c94f7c;
+      animation: fadeIn 3s ease;
+    }
+    .float {
+      position: fixed;
+      bottom: -20px;
+      opacity: 0.7;
+      animation: floatUp linear infinite;
+      z-index: -1;
+    }
+    @keyframes floatUp {
+      from { transform: translateY(0) rotate(0); opacity: 0.8; }
+      to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+    }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <h1>Happy Boyfriend’s Day 💖</h1>
+
+  <div class="message">
+    I’m so proud of you and everything you do.<br>
+    Being with you makes life so beautiful and full of love.<br>
+    Thank you for being my safe place, my smile, and my forever.<br>
+    I love you endlessly ✨💕
+  </div>
+
+  <div class="gallery">
+    <div class="photo-card"><img src="WhatsApp Image 2025-10-03 at 6.04.57 PM.jpeg" alt="Playful outdoor photo"></div>
+    
+    <div class="photo-card"><img src="WhatsApp Image 2025-10-03 at 6.04.11 PM.jpeg" alt="Standing pose at night"></div>
+    
+    <div class="photo-card"><img src="WhatsApp Image 2025-10-03 at 6.05.30 PM.jpeg" alt="Close-up selfie"></div>
+  </div>
+
+  <footer>Forever Yours 🌸</footer>
+
+  <script>
+    const symbols = ["❤","❀","✿","❣","♡","🌸"];
+    function createFloat() {
+      const el = document.createElement("div");
+      el.className = "float";
+      el.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+      el.style.left = Math.random() * 100 + "vw";
+      el.style.fontSize = (20 + Math.random() * 30) + "px";
+      el.style.animationDuration = (5 + Math.random() * 5) + "s";
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 10000);
+    }
+    setInterval(createFloat, 600);
+  </script>
+</body>
+</html>
